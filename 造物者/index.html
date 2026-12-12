@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>造物者 · 像素生态沙盒</title>
+<link rel="stylesheet" href="style.css">
+<header><canvas id="logo" width="16" height="16"></canvas><h1>造物者</h1><small>像素生态沙盒</small><button id="help">玩法说明　?</button></header>
+<main>
+<section>
+<div class="bar"><strong>01　河谷初晴</strong><button id="season" title="切换季节"></button><button id="clock" title="切换昼夜"></button><span id="status" aria-live="polite">模拟中</span><button id="pause">Ⅱ　暂停</button><button id="reset">↺　重置</button></div>
+<canvas id="world" width="240" height="144" aria-label="拖动画笔，在河谷里添加元素"></canvas>
+<div class="base"><span id="tip"></span><output id="pos">240 × 144</output></div>
+</section>
+<aside>
+<h2>元素画笔</h2><div id="tools"></div>
+<label>笔刷大小 <output id="size">5 px</output><input id="brush" type="range" min="1" max="15" step="2" value="5"></label>
+<h2>天气</h2><div id="weather"><button id="sun">晴天</button><button id="rain">降雨</button></div>
+<button id="fish">放养小鱼 ＋</button><button id="clear">清空画布</button><button id="save">保存风景 ↓</button>
+</aside></main>
+<footer><span>造物者　 /　 像素生态沙盒</span><span id="stats"></span></footer>
+<dialog><h2>在河谷里做个小实验</h2><p>选中元素，在画面上按住拖动。右键可临时擦除，空格键暂停或继续。</p><p>先用岩石围一个水池，铺上泥土，撒几颗种子，再下场雨。种子在泥土或草地上接触水后就会萌发。转晴后，幼苗长得更快，积水也会慢慢蒸发。</p><p>每分钟过一天，每天换一季。点顶部季节或时间可快进。夏天水分蒸发更快，冬天下雪，树苗生长放缓。小鱼需要一片连续的深水，水干后可重新放养。</p><p>暂停时仍能绘制。清空可以从零造景，重置会还原初始河谷。保存风景会下载当前画面的 PNG 图片。</p><form method="dialog"><button>回到河谷</button></form></dialog>
+<script src="world.js"></script></html>

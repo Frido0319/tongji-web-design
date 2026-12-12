@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:auto;width:min(94%,1230px);color:#203c34;background:#f6f3e3;font:15px "Noto Sans CJK SC",sans-serif}
+header,footer,.bar,.base,label{display:flex;align-items:center;gap:14px}
+header{padding:24px 0 20px}h1{font-size:30px;letter-spacing:3px;margin:0}small{font-size:14px;letter-spacing:3px;color:#577163}
+canvas{image-rendering:pixelated;display:block}#logo{width:48px}
+button{font:inherit;color:inherit;font-weight:bold;cursor:pointer;background:#fffdf0;border:2px solid #203c34;padding:8px 14px;box-shadow:0 3px #203c34;border-radius:4px}
+button:hover{background:#f4df93}button:active{translate:0 2px;box-shadow:none}button[aria-pressed=true],#save{background:#225947;color:white}
+#help,#status,.base output,label output{margin-left:auto}
+main{display:grid;grid-template-columns:1fr 256px;gap:22px;align-items:start}
+section,aside,dialog{border:3px solid #203c34;background:#fffdf0;box-shadow:4px 5px #203c34;border-radius:6px;overflow:hidden}
+.bar,.base{padding:12px 18px}.bar{background:#203c34;color:#fffdf0}.bar button{font-size:14px;background:transparent;box-shadow:none;border:1px solid #91aa94;padding:5px 10px}.bar button:hover{color:#ffe792}
+#status{color:#bce8a6;font-size:13px}strong{letter-spacing:2px}
+#world{width:100%;touch-action:none;cursor:crosshair}
+.base{font-size:14px;min-height:50px}output,footer{font:13px monospace;color:#577163}
+aside{padding:18px}h2{font-size:16px;margin:0 0 12px;letter-spacing:2px}
+#tools,#weather{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+#tools button{display:flex;align-items:center;gap:8px;padding:8px 10px}#tools canvas{width:29px}
+label{margin:25px 0 18px;flex-wrap:wrap;gap:5px;font-weight:bold;border-bottom:1px dashed #98a492;padding-bottom:16px}
+input{width:100%;accent-color:#205b42;cursor:pointer}
+aside>button{width:100%;margin-top:12px}#clear{margin-top:26px}
+footer{justify-content:space-between;padding:24px 0}
+dialog{width:min(90%,420px);padding:26px;color:inherit;line-height:1.8;overflow:auto}dialog::backdrop{background:#10272899}
+@media(max-width:930px){main{grid-template-columns:1fr;gap:15px}#tools{grid-template-columns:repeat(4,1fr)}#tools button{justify-content:center}aside>button{width:48%}#save{float:right;margin-top:26px}}
+@media(max-width:600px){header{padding:12px 0}small,#status,.base output{display:none}h1{font-size:23px}#logo{width:36px}.bar{gap:6px;padding:9px;font-size:13px}.bar strong{margin-right:auto}.bar button{padding:4px 6px}.base{padding:8px;font-size:12px;min-height:38px}aside{padding:12px}#tools{gap:7px}#tools button{font-size:13px;flex-direction:column;padding:5px;gap:2px}label{margin:14px 0 10px;padding-bottom:8px}footer{font-size:11px;gap:4px;flex-wrap:wrap}}
+#fish{margin:18px 0 0;background:#ffe5ab}
+#clear{margin-top:12px}
+@media(max-width:930px){#fish{width:100%}#save{margin-top:12px}}
+@media(max-width:650px){.bar{flex-wrap:wrap}.bar strong{width:100%}.bar button{flex:1;font-size:12px;padding:5px 0}#clock{flex:1.6}#status{display:none}}
